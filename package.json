@@ -1,0 +1,8 @@
+{
+  "name": "mygta-escape",
+  "version": "1.0.0",
+  "description": "GTA-Style Police Escape Game with A* Pathfinding",
+  "scripts": {
+    "dev": "npx -y serve . -l 3000 --no-clipboard"
+  }
+}
